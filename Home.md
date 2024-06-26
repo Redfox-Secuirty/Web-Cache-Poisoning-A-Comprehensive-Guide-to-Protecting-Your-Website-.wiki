@@ -56,7 +56,7 @@ Constructing a basic web cache poisoning attack entails identifying unkeyed inpu
 
 In this practical demonstration, we are using a vulnerable [Lab from Portswigger.](https://portswigger.net/web-security/web-cache-poisoning/exploiting-design-flaws/lab-web-cache-poisoning-with-an-unkeyed-header)
  
-**Description–**
+**Description –**
 
 This lab is vulnerable to web cache poisoning because it handles input from an unkeyed header in an unsafe way. An unsuspecting user regularly visits the site’s home page. To solve this lab, poison the cache with a response that executes an alert(document. cookie) in the visitor’s browser. Let’s get started –
  
